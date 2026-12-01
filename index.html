@@ -156,7 +156,7 @@
             color: inherit;
         }
 
-        .project-item:hover {
+        a.project-item:hover {
             background-color: var(--ground-raised);
         }
 
@@ -169,8 +169,12 @@
             color: var(--text-default);
         }
 
-        .project-item:hover .project-id {
+        a.project-item:hover .project-id {
             color: var(--accent);
+        }
+
+        .project-item[aria-disabled="true"] .project-desc {
+            color: var(--text-secondary);
         }
 
         .clone-link {
@@ -246,6 +250,11 @@
         </header>
 
         <div class="project-list">
+
+            <div class="project-item" aria-disabled="true">
+                <span class="project-id">100</span>
+                <span class="project-desc">100 Days Reflection</span>
+            </div>
 
             <a href="99-clarity/index.html" class="project-item">
                 <span class="project-id">99-clarity</span>
